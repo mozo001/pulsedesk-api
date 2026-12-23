@@ -1,0 +1,8 @@
+django
+djangorestframework
+djangorestframework-simplejwt
+drf-spectacular
+gunicorn
+psycopg[binary] 
+
+python-dotenv
